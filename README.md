@@ -31,7 +31,7 @@ A real-time computer vision pipeline that detects and tracks multiple objects in
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/CodeAlpha_ObjectDetection.git
+git clone https://github.com/syedtamimnsu/Object-Detection-and-Tracking.git
 cd CodeAlpha_ObjectDetection
 ```
 
